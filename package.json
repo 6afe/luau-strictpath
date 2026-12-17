@@ -1,0 +1,43 @@
+{
+  "name": "luau-strictpath",
+  "version": "1.0.0",
+  "description": "Type-coverage and --!strict migration analyzer for Luau/Roblox codebases: annotation coverage, any-usage, dependency-first migration plan, CI gates. Zero dependencies.",
+  "license": "MIT",
+  "author": "Mohammed Alshehri (6afe)",
+  "type": "commonjs",
+  "main": "src/index.cjs",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "bin": {
+    "luau-strictpath": "bin/cli.cjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "luau",
+    "roblox",
+    "strict",
+    "type-coverage",
+    "migration",
+    "static-analysis",
+    "ci"
+  ],
+  "sideEffects": false
+}
